@@ -1,0 +1,3 @@
+# ユーザーデータ（読み上げ用テキストファイル）
+userdata/*
+!userdata/.gitkeep
